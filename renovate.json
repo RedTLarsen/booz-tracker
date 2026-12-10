@@ -3,5 +3,13 @@
   "extends": ["config:recommended"],
   "dependencyDashboard": {
     "enabled": true
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Automerge patch-opdateringer efter succesfulde CI-checks",
+      "matchUpdateTypes": ["patch"],
+      "automerge": true,
+      "automergeType": "pr"
+    }
+  ]
 }
